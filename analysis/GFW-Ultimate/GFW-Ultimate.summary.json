@@ -5,7 +5,7 @@
   "sources": [
     {
       "source": "https://raw.githubusercontent.com/gfwlist/gfwlist/master/list.txt",
-      "rules": 4417,
+      "rules": 4420,
       "ok": true
     },
     {
@@ -14,9 +14,9 @@
       "ok": true
     }
   ],
-  "raw_rules": 11798,
-  "deduped_rules": 7539,
-  "output_rules": 7539,
+  "raw_rules": 11801,
+  "deduped_rules": 7542,
+  "output_rules": 7542,
   "duplicates": 4259,
   "dropped": 0,
   "shadowed": 330,
