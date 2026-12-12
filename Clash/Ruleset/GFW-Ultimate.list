@@ -5,10 +5,10 @@
 # https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyGFWlist.list
 # 治理配置：Scripts/rule_governance.yaml::GFW-Ultimate
 # 处理模式：gfw_ultimate
-# 更新时间：2026-12-11 10:36:12
-# 原始规则数：11801条
-# 去重后规则数：7542条
-# 输出规则数：7542条
+# 更新时间：2026-12-12 10:30:09
+# 原始规则数：11803条
+# 去重后规则数：7544条
+# 输出规则数：7544条
 # 重复规则数：4259条
 # 丢弃规则数：0条
 # 遮蔽规则数：330条
@@ -1397,6 +1397,7 @@ DOMAIN-SUFFIX,avoision.com
 DOMAIN-SUFFIX,axios.com
 DOMAIN-SUFFIX,axureformac.com
 DOMAIN-SUFFIX,azirevpn.com
+DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,boylove.cc
 DOMAIN-SUFFIX,blue-plus.net
 DOMAIN-SUFFIX,briarproject.org
@@ -1566,6 +1567,7 @@ DOMAIN-SUFFIX,buzzsprout.com
 DOMAIN-SUFFIX,bvpn.com
 DOMAIN-SUFFIX,bwh1.net
 DOMAIN-SUFFIX,bypasscensorship.org
+DOMAIN-SUFFIX,cohere.com
 DOMAIN-SUFFIX,cnyes.com
 DOMAIN-SUFFIX,cmoney.tw
 DOMAIN-SUFFIX,cmmedia.com.tw
