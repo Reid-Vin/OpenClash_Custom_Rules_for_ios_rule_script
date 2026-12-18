@@ -5,10 +5,10 @@
 # https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyGFWlist.list
 # 治理配置：Scripts/rule_governance.yaml::GFW-Ultimate
 # 处理模式：gfw_ultimate
-# 更新时间：2026-12-17 23:55:31
-# 原始规则数：11804条
-# 去重后规则数：7545条
-# 输出规则数：7545条
+# 更新时间：2026-12-18 23:55:56
+# 原始规则数：11807条
+# 去重后规则数：7548条
+# 输出规则数：7548条
 # 重复规则数：4259条
 # 丢弃规则数：0条
 # 遮蔽规则数：330条
@@ -1940,6 +1940,7 @@ DOMAIN-SUFFIX,dwnews.com
 DOMAIN-SUFFIX,dwnews.net
 DOMAIN-SUFFIX,dynawebinc.com
 DOMAIN-SUFFIX,dysfz.cc
+DOMAIN-SUFFIX,ehgt.org
 DOMAIN-SUFFIX,e-info.org.tw
 DOMAIN-SUFFIX,movie.eroterest.net
 DOMAIN-SUFFIX,edigest.hk
@@ -2453,6 +2454,7 @@ DOMAIN-SUFFIX,hxwk.org
 DOMAIN-SUFFIX,hyperrate.com
 DOMAIN-SUFFIX,hypothes.is
 DOMAIN-SUFFIX,ebook.hyread.com.tw
+DOMAIN-SUFFIX,itsacg.com
 DOMAIN-SUFFIX,ipac.global
 DOMAIN-SUFFIX,infosec.exchange
 DOMAIN-SUFFIX,investing.com
@@ -2946,6 +2948,7 @@ DOMAIN-SUFFIX,mymoe.moe
 DOMAIN-SUFFIX,myparagliding.com
 DOMAIN-SUFFIX,mypopescu.com
 DOMAIN-SUFFIX,myspacecdn.com
+DOMAIN-SUFFIX,nhentai.com
 DOMAIN-SUFFIX,nextapple.com
 DOMAIN-SUFFIX,njavtv.com
 DOMAIN-SUFFIX,njav.tv
