@@ -5,10 +5,10 @@
 # https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyGFWlist.list
 # 治理配置：Scripts/rule_governance.yaml::GFW-Ultimate
 # 处理模式：gfw_ultimate
-# 更新时间：2026-12-25 00:29:20
-# 原始规则数：11807条
-# 去重后规则数：7548条
-# 输出规则数：7548条
+# 更新时间：2026-12-26 00:24:46
+# 原始规则数：11808条
+# 去重后规则数：7549条
+# 输出规则数：7549条
 # 重复规则数：4259条
 # 丢弃规则数：0条
 # 遮蔽规则数：330条
@@ -4142,6 +4142,7 @@ DOMAIN-SUFFIX,vporn.com
 DOMAIN-SUFFIX,vrchat.com
 DOMAIN-SUFFIX,vrporn.com
 DOMAIN-SUFFIX,vtunnel.com
+DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,waifulabs.com
 DOMAIN-SUFFIX,womany.net
 DOMAIN-SUFFIX,wallhaven.cc
